@@ -1,0 +1,2 @@
+Welcome to the suhel wiki!
+this is suhel if you want something about any topic so leave your valuable comment which i will read and write about that only. For ex-para on student life ,or someones biography i will write about that .it will be fresh and very easy to write and learn[https://github.com/suhelmohd/suhel.git](https://github.com/suhelmohd/suhel.git) click on this link and leave your comment ask any question without hesitation 
